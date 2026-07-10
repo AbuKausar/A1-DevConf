@@ -161,3 +161,302 @@ header {
     font-size: 15px;
     color: #575757;
 }
+
+/* ============================= Pricing Styles =============================*/
+.pricing {
+    background-color: #f7f7f9;
+    padding: 100px 0;
+}
+
+.pricing-container {
+    width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.secure-title {
+    margin-bottom:20px;
+}
+
+.section-subtitle {
+    font-size: 16px;
+    color: #575757;
+    margin-bottom: 60px;
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    text-align: left;
+}
+
+.price-card {
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 36px 32px;
+}
+
+.price-card.featured {
+    background-color: #10131f;
+    border-color: #10131f;
+}
+
+.plan-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: #575757;
+    text-transform: uppercase;
+}
+
+.featured .plan-name {
+    color: #a3b3ff;
+}
+
+.price {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 10px 0 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.featured .price {
+    color: #ffffff;
+    border-bottom: 1px solid #333645;
+}
+
+.price span {
+    display: block;
+    font-size: 14px;
+    font-weight: 400;
+    color: #575757;
+    margin-top: 4px;
+}
+
+.featured .price span {
+    color: #9a9dab;
+}
+
+.feature-list {
+    list-style: none;
+    margin-bottom: 32px;
+}
+
+.feature-list li {
+    font-size: 15px;
+    color: #333333;
+    padding-left: 20px;
+    position: relative;
+    line-height: 2.1;
+}
+
+.featured .feature-list li {
+    color: #dcdde3;
+}
+
+.feature-list li::before {
+    content: "•";
+    color: #1D4ED8;
+    position: absolute;
+    left: 0;
+}
+
+.featured .feature-list li::before {
+    color: #38d39f;
+}
+
+.price-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    border: 1.5px solid #1D4ED8;
+    color: #1D4ED8;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 14px 0;
+    border-radius: 6px;
+}
+
+.price-btn.filled {
+    background-color: #1D4ED8;
+    color: #ffffff;
+    border-color: #1D4ED8;
+}
+
+/* ============================= Hackathon Styles =============================*/
+.hackathon {
+    background-color: #10131f;
+    padding: 100px 0;
+}
+
+.hackathon-container {
+    width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.hackathon-text .tag {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #38d39f;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.hackathon-text h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.hackathon-text p {
+    font-size: 16px;
+    color: #b5b7c2;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.timeline {
+    list-style: none;
+    border-left: 1px solid #333645;
+    margin-bottom: 34px;
+}
+
+.timeline li {
+    position: relative;
+    font-size: 15px;
+    color: #dcdde3;
+    padding: 0 0 18px 24px;
+}
+
+.timeline li::before {
+    content: "";
+    position: absolute;
+    left: -5px;
+    top: 6px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #38d39f;
+}
+
+.timeline .time {
+    font-size: 13px;
+    color: #38d39f;
+    margin-right: 8px;
+}
+
+.stats {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 36px;
+}
+
+.stats strong {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.stats span {
+    font-size: 13px;
+    color: #8b8d99;
+}
+
+.hackathon-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #1D4ED8;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 14px 28px;
+    border-radius: 6px;
+}
+
+/* ---- Terminal mockup ---- */
+.terminal {
+    background-color: #05070d;
+    border: 1px solid #262838;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.terminal-bar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 14px;
+    background-color: #14172a;
+    border-bottom: 1px solid #262838;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.dot.red {
+    background-color: #ff5f57;
+}
+
+.dot.yellow {
+    background-color: #febc2e;
+}
+
+.dot.green {
+    background-color: #28c840;
+}
+
+.filename {
+    margin-left: 8px;
+    font-size: 12px;
+    color: #6c6f80;
+}
+
+.terminal-body {
+    padding: 22px 20px 26px;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.terminal-body .prompt {
+    color: #38d39f;
+    margin-right: 8px;
+}
+
+.terminal-body .muted {
+    color: #5a5c6b;
+}
+
+.terminal-body .success {
+    color: #38d39f;
+}
+
+.cursor {
+    display: inline-block;
+    width: 7px;
+    height: 15px;
+    background-color: #dcdde3;
+    vertical-align: middle;
+    animation: blink 1.1s steps(1) infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
