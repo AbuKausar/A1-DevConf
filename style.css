@@ -1,4 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-color: orange;
-    
+    font-family: "Inter", sans-serif;
+}
+
+header {
+    background-color: #ffffff;
+}
+/* ======================== Navbar styles ===========================*/
+.navbar {
+    width: 1200px;
+    height: 80px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    height: 40px;
+    cursor: pointer;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-menu a {
+    font-size: 16;
+    text-decoration: none;
+    color: #575757;
+}
+
+.register-btn {
+    font-size: 16;
+    font-weight: bold;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #1D4ED8;
+    padding: 12px 24px;
+    border-radius: 6px;
+}
+
+/* ============================= Banner Styles =============================*/
+.hero {
+    height: 700px;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("./images/banner.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    width: 760px;
+    text-align: center;
+}
+
+.hero-content h1 {
+    color: #ffffff;
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+.hero-content em {
+    font-style: italic;
+}
+
+.hero-content p {
+    color: #ffffff;
+    font-size: 24px;
+    line-height: 1.5;
+    margin-bottom: 60px;
+}
+
+.hero-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #1D4ED8;
+    color: #ffffff;
+    padding: 18px 40px;
+    border-radius: 8px;
+    font-size: 24px;
+    font-weight: 600;
 }
