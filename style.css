@@ -36,13 +36,13 @@ header {
 }
 
 .nav-menu a {
-    font-size: 16;
+    font-size: 16px;
     text-decoration: none;
     color: #575757;
 }
 
 .register-btn {
-    font-size: 16;
+    font-size: 16px;
     font-weight: bold;
     text-decoration: none;
     color: #ffffff;
@@ -96,7 +96,7 @@ header {
     color: #ffffff;
     padding: 18px 40px;
     border-radius: 8px;
-    font-size: 24gpx;
+    font-size: 24px;
     font-weight: 600;
 }
 /* ============================= Speakers Styles =============================*/
