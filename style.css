@@ -460,3 +460,50 @@ header {
         opacity: 0;
     }
 }
+
+/* ============================= Footer Styles =============================*/
+footer {
+    background-color: #ffffff;
+}
+
+.footer-container {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 70px 0 50px;
+}
+
+.footer-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+.footer-top .logo img {
+    height: 36px;
+}
+
+.social-links {
+    display: flex;
+    gap: 22px;
+}
+
+.social-links a {
+    color: #575757;
+}
+
+.social-links a:hover {
+    color: #1D4ED8;
+}
+
+.footer-divider {
+    border: none;
+    border-top: 1px solid #e5e5e5;
+    margin-bottom: 26px;
+}
+
+.footer-copy {
+    text-align: center;
+    font-size: 14px;
+    color: #8b8d99;
+}
